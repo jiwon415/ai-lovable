@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+
+# Build outputs (if generated)
+dist/
+build/
+.vite/
+
+# Local env / secrets
+.env
+.env.*
+
